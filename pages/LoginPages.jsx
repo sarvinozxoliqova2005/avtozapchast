@@ -36,7 +36,7 @@ const formatRuPhone = (rawValue) => {
 const LoginPages = () => {
   const [activeTab, setActiveTab] = useState('phone') // 'email' | 'phone'
   const [email, setEmail] = useState('')
-  const [phone, setPhone] = useState('+7 (987) 345 - 67 - 49')
+  const [phone, setPhone] = useState('+998')
   const [password, setPassword] = useState('')
   const [rememberMe, setRememberMe] = useState(false)
   const navigate = useNavigate()
